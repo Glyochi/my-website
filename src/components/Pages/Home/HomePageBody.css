@@ -34,7 +34,7 @@
     }
 
     .pfp {
-        @apply scale-[1.1] ml-[0.8vw] mt-[1vw]
+        @apply scale-[2.4] ml-[-4.2vw] mt-[4vw]
         transition-all duration-300
         ;
     }
